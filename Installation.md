@@ -1,4 +1,4 @@
-# Installation
+
 smartMoney was built using Laravel framework.
 
 1. Download source code [smartMoney](https://github.com/mrahmadt/smartMoney)
