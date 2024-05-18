@@ -1,3 +1,6 @@
+# document not ready yet, below a draft by Chatgpt - some features not exist!
+
+
 # Detection & Alert of Abnormal Transactions
 
 The Detection & Alert of Abnormal Transactions feature in smartMoney helps you identify unusual withdrawals and notify you promptly, ensuring better financial control and security.
